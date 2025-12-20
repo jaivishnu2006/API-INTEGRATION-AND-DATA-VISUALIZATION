@@ -38,3 +38,6 @@
 
 
 # OUTPUT:
+![Image](https://github.com/user-attachments/assets/c7e18ba3-7bc1-4f7e-aad7-2352777b4a3d)
+![Image](https://github.com/user-attachments/assets/5d49d8d5-8179-4a08-8692-64f123cff30a)
+![Image](https://github.com/user-attachments/assets/b1a2759e-ecb9-44d0-89b0-fd1fdf2e7e79)
